@@ -294,7 +294,7 @@
           "packages/protocol/fixtures/readme-example.ts",
           "docs/protocol/v1.md"
         ],
-        "sourceHash": "sha256:c20fb65fda12328c2bb4797c95a9120db4b0fd031c198f1ac36f26b76e6f0a82"
+        "sourceHash": "sha256:820cd3fe2ca1506a07e1836fe9debea174c26bb2349d7f9c365e60d9b0ff4a24"
       },
       "exceptions": []
     },
@@ -657,7 +657,7 @@
           "packages/angular/fixtures/readme-example.ts",
           "docs/getting-started/angular.mdx"
         ],
-        "sourceHash": "sha256:f2a45a05a90e83054ded7d88857e8a14b6ac5ae82a383e734cd67a8a7a2469c6"
+        "sourceHash": "sha256:a2e5c4353434fce4cdfb02301bb62e71107ca10a8343bd7090df068f55c8449f"
       },
       "exceptions": [
         {

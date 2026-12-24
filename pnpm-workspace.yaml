@@ -60,6 +60,8 @@ overrides:
   "babel-plugin-jsx-dom-expressions>parse5": "8.1.1"
   # @agentskit/angular 0.4.7+ pins @agentskit/core 1.12.3+, whose types conflict with core 1.15 used by chat (build fails).
   "@agentskit/angular@>=0.4.7 <0.5": "0.4.6"
+  # Workspace only (packages/angular is private): its adapter @agentskit/angular 0.4.6 pins core 1.12.2.
+  "@agentskit/core@>=1.12 <1.13": "1.12.2"
   # Security fixes, each kept inside its own major (Dependabot / pnpm audit, 2026-12-24).
   "cross-spawn@>=7 <8": "7.1.2"
   "ws@>=7 <7.5.14": "7.5.14"
@@ -73,12 +75,8 @@ overrides:
   "minimatch@>=11.0.6 <=11.0.9": "11.0.10"
   # fumadocs-mdx (build-time) declares zod 3; zod 3 has no fixed release, so the parent gets zod 4.6.7.
   "fumadocs-mdx>zod": "4.6.7"
-  # @agentskit/doc-bridge declares minimatch 10; 10.x has no fix, so the parent gets 11.0.11.
-  "@agentskit/doc-bridge>minimatch": "11.0.11"
   # Example app only: @expo/cli declares zod 3 (no 3.x fix); expo 58 is a major, so the parent gets zod 4.6.7.
   "@expo/cli>zod": "4.6.7"
-  # Example app only: @expo/fingerprint declares minimatch 10; 10.x has no fix, so the parent gets 11.0.11.
-  "@expo/fingerprint>minimatch": "11.0.11"
 
 patchedDependencies:
   image-size-next@1.2.2: patches/image-size-next@1.2.2.patch
