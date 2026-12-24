@@ -190,7 +190,7 @@
           ".github/workflows/release.yml",
           ".github/workflows/release-alpha.yml"
         ],
-        "sourceHash": "sha256:86e47e56b5248d9e6866387e9e4207dfafbfb7d3a15f167fc2fc83dd7abb7dc9"
+        "sourceHash": "sha256:49ba58901fdd71a56f36b3801f6cefc1874f63c21641791bb7dda88467eded1d"
       },
       "exceptions": []
     },
@@ -294,7 +294,7 @@
           "packages/protocol/fixtures/readme-example.ts",
           "docs/protocol/v1.md"
         ],
-        "sourceHash": "sha256:d75b8926494d6cbf6eb0692e39f33837edd83d39ca3715259efadc492d414fa7"
+        "sourceHash": "sha256:820cd3fe2ca1506a07e1836fe9debea174c26bb2349d7f9c365e60d9b0ff4a24"
       },
       "exceptions": []
     },
@@ -495,7 +495,7 @@
           "packages/vue/fixtures/readme-example.ts",
           "docs/getting-started/vue.mdx"
         ],
-        "sourceHash": "sha256:978a48f605a0e08b697e0dda205182d57388d5bb172e19ae86989605a16b94a6"
+        "sourceHash": "sha256:62c7ce9a1b66da3823294d7c0db15c2d54091ab8521d3a097578ac7f0cdd2093"
       },
       "exceptions": [
         {

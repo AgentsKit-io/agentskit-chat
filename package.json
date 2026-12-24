@@ -4,7 +4,7 @@
   "private": true,
   "description": "Cross-framework application framework for interactive agent experiences, built on AgentsKit.",
   "license": "MIT",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.34.10",
   "scripts": {
     "build": "pnpm --filter './packages/**' -r --if-present build && node scripts/assemble-chat-package.mjs && pnpm --filter './apps/**' -r --if-present build",
     "dev": "pnpm --filter @agentskit/chat-example-react dev",
@@ -74,7 +74,7 @@
     "pg": "8.23.1",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12",
-    "wrangler": "4.152.0",
+    "wrangler": "4.176.1",
     "zod": "^4.6.7"
   }
 }

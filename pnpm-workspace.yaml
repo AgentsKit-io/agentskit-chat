@@ -5,7 +5,7 @@ packages:
 overrides:
   # GHSA-9wx9-5pv9-3349
   seroval: "1.6.11"
-  shell-quote: "1.11.0"
+  shell-quote: "1.12.0"
   # GHSA-jqff-g426-hqxp, GHSA-f65p-4m7j-42xc, GHSA-fph4-wmhf-6fwf,
   # GHSA-5jgf-p345-68v8, GHSA-qw65-cvwx-89v3, GHSA-hrr3-gc8f-f4qj
   # GHSA-333x-w4r6-6crp
@@ -13,18 +13,18 @@ overrides:
   next: ">=15.5.28 <16"
   sharp: ">=0.35.0 <1"
   postcss: ">=8.5.23 <9"
-  nanoid: "3.3.18"
+  nanoid: "3.3.20"
   image-size: "npm:image-size-next@1.2.2"
   # GHSA-5j98-mcp5-4vw2 (glob CLI command injection, fixed in 10.5.0) and
   # GHSA-3g3m-2fjr-6pw4 (abort bypass in glob 9.0.0-14.0.1, fixed only in 14.0.2)
-  "glob@>=9 <14.0.2": "14.0.6"
+  "glob@>=9 <14.0.2": "14.0.9"
   # GHSA-q2hr-2g5m-vwhr
   brace-expansion: ">=5.0.12 <6"
   # @opennextjs/cloudflare (devDependency, build-time only) -> glob@9 -> minimatch@8 needs the
   # CJS default export of brace-expansion 2.x; pinned to the latest 2.x release (2.1.7).
   "minimatch@8>brace-expansion": "2.1.7"
   # GHSA-p98j-92pf-mc4p, GHSA-cg2g-xh64-v4q7
-  dompurify: "3.4.17"
+  dompurify: "3.5.0"
   # GHSA-j22f-vq7h-c4qm, GHSA-mcm9-63f2-9j32, GHSA-x5rw-q4pp-hg5g,
   # GHSA-4q55-j62x-fr9h, GHSA-9rgm-9g3h-6x36, GHSA-hx4r-w6wj-j8fg
   devalue: "5.9.4"
@@ -53,6 +53,30 @@ overrides:
   '@agentskit/doc-bridge>react': "19.3.1"
   '@agentskit/doc-bridge>zod': "4.6.7"
   '@agentskit/harness>zod': "4.6.7"
+  # Security fixes within the same major (Dependabot/pnpm audit, 2026-12-24).
+  "semver@>=7 <8": "7.8.6"
+  "terser@>=5 <6": "5.51.3"
+  # Dev-only (example-solid build): babel-plugin-jsx-dom-expressions declares parse5 ^7; parse5 8.1.1 carries the fix.
+  "babel-plugin-jsx-dom-expressions>parse5": "8.1.1"
+  # @agentskit/angular 0.4.7+ pins @agentskit/core 1.12.3+, whose types conflict with core 1.15 used by chat (build fails).
+  "@agentskit/angular@>=0.4.7 <0.5": "0.4.6"
+  # Workspace only (packages/angular is private): its adapter @agentskit/angular 0.4.6 pins core 1.12.2.
+  "@agentskit/core@>=1.12 <1.13": "1.12.2"
+  # Security fixes, each kept inside its own major (Dependabot / pnpm audit, 2026-12-24).
+  "cross-spawn@>=7 <8": "7.1.2"
+  "ws@>=7 <7.5.14": "7.5.14"
+  "ws@>=8 <8.23.0": "8.23.0"
+  "node-forge@<=1.4.3": "1.4.4"
+  "es-toolkit@>=1.26.0 <1.53.1": "1.53.1"
+  "qs@>=6.7.0 <=6.16.0": "6.16.1"
+  "undici@>=7 <7.30.1": "7.30.1"
+  "postcss-selector-parser@>=7 <7.1.8": "7.1.8"
+  "vite@>=8.3.0 <8.3.7": "8.3.7"
+  "minimatch@>=11.0.6 <=11.0.9": "11.0.10"
+  # fumadocs-mdx (build-time) declares zod 3; zod 3 has no fixed release, so the parent gets zod 4.6.7.
+  "fumadocs-mdx>zod": "4.6.7"
+  # Example app only: @expo/cli declares zod 3 (no 3.x fix); expo 58 is a major, so the parent gets zod 4.6.7.
+  "@expo/cli>zod": "4.6.7"
 
 patchedDependencies:
   image-size-next@1.2.2: patches/image-size-next@1.2.2.patch
@@ -65,4 +89,4 @@ onlyBuiltDependencies:
 packageExtensions:
   node-pty@1.1.0:
     dependencies:
-      node-gyp: "^12.0.0"
+      node-gyp: "^13.2.0"
