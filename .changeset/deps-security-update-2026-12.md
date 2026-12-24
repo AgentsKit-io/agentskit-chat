@@ -1,4 +1,5 @@
 ---
+
 "@agentskit/chat": patch
 "@agentskit/chat-protocol": patch
 ---
