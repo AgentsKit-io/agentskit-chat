@@ -56,8 +56,6 @@ overrides:
   # Security fixes within the same major (Dependabot/pnpm audit, 2026-12-24).
   "semver@>=7 <8": "7.8.6"
   "terser@>=5 <6": "5.51.3"
-  # Build-time (node-gyp, node-pty) only: node-gyp 12 declares tar ^7; tar 8 carries the fix.
-  "node-gyp>tar": "8.2.0"
   # Dev-only (example-solid build): babel-plugin-jsx-dom-expressions declares parse5 ^7; parse5 8.1.1 carries the fix.
   "babel-plugin-jsx-dom-expressions>parse5": "8.1.1"
   # @agentskit/angular 0.4.7+ pins @agentskit/core 1.12.3+, whose types conflict with core 1.15 used by chat (build fails).
@@ -93,4 +91,4 @@ onlyBuiltDependencies:
 packageExtensions:
   node-pty@1.1.0:
     dependencies:
-      node-gyp: "^12.0.0"
+      node-gyp: "^13.2.0"
