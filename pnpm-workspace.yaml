@@ -72,7 +72,7 @@ overrides:
   "undici@>=7 <7.30.1": "7.30.1"
   "postcss-selector-parser@>=7 <7.1.8": "7.1.8"
   "vite@>=8.3.0 <8.3.7": "8.3.7"
-  "minimatch@>=11.0.6 <=11.0.9": "11.0.10"
+  "minimatch@>=11.0.6 <=11.0.9": "11.0.25"
   # fumadocs-mdx (build-time) declares zod 3; zod 3 has no fixed release, so the parent gets zod 4.6.7.
   "fumadocs-mdx>zod": "4.6.7"
   # Example app only: @expo/cli declares zod 3 (no 3.x fix); expo 58 is a major, so the parent gets zod 4.6.7.
