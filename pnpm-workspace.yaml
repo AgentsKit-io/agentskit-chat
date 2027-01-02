@@ -4,8 +4,8 @@ packages:
 
 overrides:
   # GHSA-9wx9-5pv9-3349
-  seroval: "1.6.11"
-  shell-quote: "1.12.0"
+  seroval: "1.9.12"
+  shell-quote: "1.12.1"
   # GHSA-jqff-g426-hqxp, GHSA-f65p-4m7j-42xc, GHSA-fph4-wmhf-6fwf,
   # GHSA-5jgf-p345-68v8, GHSA-qw65-cvwx-89v3, GHSA-hrr3-gc8f-f4qj
   # GHSA-333x-w4r6-6crp
@@ -22,26 +22,26 @@ overrides:
   brace-expansion: ">=5.0.12 <6"
   # @opennextjs/cloudflare (devDependency, build-time only) -> glob@9 -> minimatch@8 needs the
   # CJS default export of brace-expansion 2.x; pinned to the latest 2.x release (2.1.7).
-  "minimatch@8>brace-expansion": "2.1.7"
+  "minimatch@8>brace-expansion": "2.1.8"
   # GHSA-p98j-92pf-mc4p, GHSA-cg2g-xh64-v4q7
-  dompurify: "3.5.0"
+  dompurify: "3.5.2"
   # GHSA-j22f-vq7h-c4qm, GHSA-mcm9-63f2-9j32, GHSA-x5rw-q4pp-hg5g,
   # GHSA-4q55-j62x-fr9h, GHSA-9rgm-9g3h-6x36, GHSA-hx4r-w6wj-j8fg
   devalue: "5.9.4"
   # GHSA-67c8-pqhq-4rmx
-  piscina: "5.3.2"
+  piscina: "5.4.0"
   mermaid: "11.17.2"
   uuid: "11.1.1"
   esbuild: ">=0.28.1 <1"
   # GHSA-2883-xcg3-v3hh
-  'js-yaml@<4': "3.15.2"
-  'js-yaml@>=4 <5': "4.3.2"
+  'js-yaml@<4': "3.15.3"
+  'js-yaml@>=4 <5': "4.3.3"
   # GHSA-c7q8-3ch8-vqpv, GHSA-93r5-fhx6-vmg9, GHSA-w2rr-34g9-rvrj,
   # GHSA-x4fp-j954-r2f4, GHSA-27p8-2357-5qqv, GHSA-8344-3jmq-59r6,
   # GHSA-965w-775f-mr7g, GHSA-4w3w-2rp5-g8jm, GHSA-3px3-54cx-rmw9,
   # GHSA-g53g-w8rj-fmg7, GHSA-6mj3-qw4j-hgrw, GHSA-vr34-hp96-76pp,
   # GHSA-6h8r-xr42-gp59, GHSA-6gmq-8vp8-gcm6
-  '@xmldom/xmldom@<0.9': "0.8.15"
+  '@xmldom/xmldom@<0.9': "0.9.12"
   '@xmldom/xmldom@>=0.9 <1': "0.9.12"
   '@angular/common': ">=21.2.25 <22"
   '@angular/core': ">=21.2.25 <22"
@@ -55,23 +55,23 @@ overrides:
   '@agentskit/harness>zod': "4.6.7"
   # Security fixes within the same major (Dependabot/pnpm audit, 2026-12-24).
   "semver@>=7 <8": "7.8.6"
-  "terser@>=5 <6": "5.51.3"
+  "terser@>=5 <6": "5.51.4"
   # Dev-only (example-solid build): babel-plugin-jsx-dom-expressions declares parse5 ^7; parse5 8.1.1 carries the fix.
   "babel-plugin-jsx-dom-expressions>parse5": "8.1.1"
   # @agentskit/angular 0.4.7+ pins @agentskit/core 1.12.3+, whose types conflict with core 1.15 used by chat (build fails).
-  "@agentskit/angular@>=0.4.7 <0.5": "0.4.6"
+  "@agentskit/angular@>=0.4.7 <0.5": "0.5.10"
   # Workspace only (packages/angular is private): its adapter @agentskit/angular 0.4.6 pins core 1.12.2.
-  "@agentskit/core@>=1.12 <1.13": "1.12.2"
+  "@agentskit/core@>=1.12 <1.13": "1.15.0"
   # Security fixes, each kept inside its own major (Dependabot / pnpm audit, 2026-12-24).
   "cross-spawn@>=7 <8": "7.1.2"
-  "ws@>=7 <7.5.14": "7.5.14"
-  "ws@>=8 <8.23.0": "8.23.0"
+  "ws@>=7 <7.5.14": "7.5.16"
+  "ws@>=8 <8.23.0": "8.23.4"
   "node-forge@<=1.4.3": "1.4.4"
-  "es-toolkit@>=1.26.0 <1.53.1": "1.53.1"
-  "qs@>=6.7.0 <=6.16.0": "6.16.1"
-  "undici@>=7 <7.30.1": "7.30.1"
-  "postcss-selector-parser@>=7 <7.1.8": "7.1.8"
-  "vite@>=8.3.0 <8.3.7": "8.3.7"
+  "es-toolkit@>=1.26.0 <1.53.1": "1.54.0"
+  "qs@>=6.7.0 <=6.16.0": "6.17.2"
+  "undici@>=7 <7.30.1": "7.30.5"
+  "postcss-selector-parser@>=7 <7.1.8": "7.2.1"
+  "vite@>=8.3.0 <8.3.7": "8.4.6"
   "minimatch@>=11.0.6 <=11.0.9": "11.0.10"
   # fumadocs-mdx (build-time) declares zod 3; zod 3 has no fixed release, so the parent gets zod 4.6.7.
   "fumadocs-mdx>zod": "4.6.7"
